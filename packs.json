@@ -6,5 +6,21 @@
     "author": "DSB-117",
     "description": "Catches SPL token amounts scaled by the wrong constant (e.g. LAMPORTS_PER_SOL instead of 10**decimals).",
     "latest_version": "0.1.0"
+  },
+  {
+    "pack_id": "jupiter-quote-zero-slippage",
+    "name": "Jupiter zero-slippage quote",
+    "repo_url": "https://github.com/DSB-117/brainblast-jupiter-slippage-pack",
+    "author": "DSB-117",
+    "description": "Flags Jupiter aggregator quote/swap calls that hardcode slippageBps to 0, disabling sandwich/MEV protection.",
+    "latest_version": "0.1.0"
+  },
+  {
+    "pack_id": "spl-transfer-not-checked-in-payout",
+    "name": "SPL transfer not checked in payout",
+    "repo_url": "https://github.com/DSB-117/brainblast-spl-transfer-checked-pack",
+    "author": "DSB-117",
+    "description": "Flags SPL token payouts that use createTransferInstruction instead of createTransferCheckedInstruction",
+    "latest_version": "0.1.0"
   }
 ]
