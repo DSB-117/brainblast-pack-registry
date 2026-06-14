@@ -1,1 +1,10 @@
-[]
+[
+  {
+    "pack_id": "spl-amount-scaling",
+    "name": "SPL Token Amount Scaling",
+    "repo_url": "https://github.com/DSB-117/brainblast-spl-amount-pack",
+    "author": "DSB-117",
+    "description": "Catches SPL token amounts scaled by the wrong constant (e.g. LAMPORTS_PER_SOL instead of 10**decimals).",
+    "latest_version": "0.1.0"
+  }
+]
